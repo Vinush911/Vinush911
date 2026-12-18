@@ -23,7 +23,7 @@ Building lightweight **edge-AI vision models**, cross-platform **Flutter** apps,
 ---
 
 ### 🚀 Featured Projects
-* **Camouflage Object Detection (COD)** — Lightweight deep learning research (MobileNetV3-L + CBAM + boundary-guided loss) for tactical surveillance, plus **CodBenchmarker**, an Android edge-inference app running quantized **TensorFlow Lite** (`INT8`) with CameraX.
+* **[Camouflage Object Detection](https://github.com/Vinush911/COD_flutter_app)** — Lightweight deep learning research (MobileNetV3-L + CBAM + boundary-guided loss) for tactical surveillance, plus **CodBenchmarker**, an Android edge-inference app running quantized **TensorFlow Lite** (`INT8`) with CameraX.
 * **[QuestForge](https://github.com/Vinush911/LevelUpLifeApp)** — Gamified productivity, custom Markdown note-taking, and expense-tracking app inspired by RPG quest systems. *(Flutter, Dart, Firebase)*
 * **SirenNet** — Funded team-based disaster alert and reporting mobile application with real-time reporting and spam filtering. *(Flutter, Flask, Firebase)*
 * **[Mrittika AgroTech](https://mrittikaagrotech.com)** — Responsive corporate website designed and deployed for Mrittika AgroTech LLP. *(React, Tailwind CSS, JavaScript)*
