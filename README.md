@@ -57,4 +57,4 @@ Building lightweight **edge-AI vision models**, cross-platform **Flutter** apps,
 ### 📫 Connect with Me
 * **GitHub:** [@Vinush911](https://github.com/Vinush911)
 * **Location:** Mangalore, Karnataka, India
-* **LinkedIn:** *(paste your LinkedIn URL here)*
+* **LinkedIn:** *([in/vinush-kumar-795365299](https://www.linkedin.com/in/vinush-kumar-795365299/))*
