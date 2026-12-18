@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **Vinush911/Vinush911** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
